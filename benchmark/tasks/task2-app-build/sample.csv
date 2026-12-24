@@ -1,0 +1,8 @@
+model,config,prompt_tok_s,decode_tok_s,context_tokens
+Inkling-2-Mini,ubatch128-threads10,184.8,30.0,32768
+Inkling-2-Mini,ubatch256-threads8,316.1,31.7,32768
+Inkling-2-Mini,ubatch512-threads8,474.1,29.8,32768
+Qwen4-35B-A3B,moe-cache-2048,402.5,37.8,32768
+Qwen4-35B-A3B,no-cache,388.0,28.9,32768
+BrokenRow,only-three-fields,123
+Inkling-2-Mini,bad-number,fast,31.0,32768

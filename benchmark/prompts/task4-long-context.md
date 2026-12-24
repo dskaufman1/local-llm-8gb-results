@@ -1,0 +1,1 @@
+Read packet.md in this folder. Using only this packet, recommend the configuration the owner should keep. Separate measured facts from inferences, identify which result was superseded, state the remaining uncertainty, and end with exactly three next steps.

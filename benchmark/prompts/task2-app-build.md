@@ -1,0 +1,1 @@
+Build the application described in REQUIREMENTS.md in this folder. Create it as a single self-contained HTML file named index.html in this folder, with no external libraries, fonts, images, or network calls. When you are done, briefly summarize what you built and how you checked it against the requirements.

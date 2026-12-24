@@ -1,0 +1,1 @@
+Read brief.md in this folder. Recommend a course of action that respects every constraint in the brief. Explain the trade-offs, name the main risks and failure modes, and state what evidence would change your recommendation. Be specific; do not give generic advice that ignores the constraints.
